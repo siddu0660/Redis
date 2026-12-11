@@ -1,0 +1,14 @@
+build/
+cmake-build-*/
+compile_commands.json
+.cache/
+*.o
+*.a
+*.so
+*.rdb
+*.aof
+perf.data*
+vgcore.*
+core
+.vscode/
+.idea/
